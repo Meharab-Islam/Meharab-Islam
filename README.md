@@ -1,16 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E5AAC,100:1F2A44&height=220&section=header&text=Meharab%20Islam%20Nibir&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Realtime%20%26%20Streaming%20Systems&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="assets/hero.svg" alt="Meharab Islam Nibir — Flutter developer, Go and Node.js backends, realtime and live-streaming systems" width="100%"/>
 
 <a href="https://github.com/Meharab-Islam">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2E5AAC&center=true&vCenter=true&width=640&lines=Flutter+%26+Mobile+App+Developer;Building+OmniCast+%E2%80%94+a+live+streaming+platform+(SFU);Go+%2B+Pion+WebRTC+engine%2C+SDKs+in+6+languages;Author+of+arch_wizard+(Flutter+package);Always+learning%2C+always+shipping." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=6%2B+Years+in+the+Software+Industry;Flutter+%26+Mobile+App+Developer;40%2B+Flutter+apps+%E2%80%94+live+streaming%2C+chat%2C+games%2C+marketplaces;Backends+in+Go+and+Node.js;Building+OmniCast%3A+Go+%2B+Pion+WebRTC+SFU+engine;Always+learning%2C+always+shipping." alt="Typing SVG" />
 </a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/📍_Location-Rajshahi,_Bangladesh-2E5AAC?style=for-the-badge&labelColor=1F2A44"/>
-<img src="https://img.shields.io/badge/Flutter_Dev-since_2019-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Open_to-Work-2ea44f?style=for-the-badge"/>
 
 <br/><br/>
 
@@ -22,177 +16,119 @@
 
 <br/>
 
-## 👋 About Me
+<img src="assets/highlights.svg" alt="6+ years in the software industry, 40+ Flutter apps, Go and Node.js backend stacks, one media engine in Go" width="100%"/>
 
-I'm a **Flutter developer** based in Rajshahi, Bangladesh. I started learning Flutter back in **2019**, and have been building **production-grade mobile apps professionally since late 2022**. I care about clean architecture and maintainable code — enough that I built and published my own Flutter package (**`arch_wizard`**) for exactly that.
+<br/><br/>
 
-Right now I'm focused on **realtime communication systems** — SFU-based video/audio, interactive live streaming, and broadcasting — as the founder of **Softing Global**. I'm building the whole stack myself: a **media engine in Go on top of Pion WebRTC**, **client SDKs** (Flutter, web, React) and **backend SDKs** (Node.js, Python, Laravel), and a **SaaS portal** (Go + Next.js) so other teams can plug live streaming into their apps with just a URL, an API key and an API secret.
+<h2 align="center"><img src="assets/h-about.svg" alt="About me" width="100%"/></h2>
 
-- 🎯 Building **OmniCast** — a video / audio / interactive streaming & broadcasting platform (live rooms, co-hosting, PK battles, gifts, simulcast, session resume on network switch)
+I'm a **Flutter developer** based in Rajshahi, Bangladesh, with **6+ years of working in the software industry**. I started learning Flutter back in **2019**, and have been building **production-grade mobile apps professionally since late 2022**. I care about clean architecture and maintainable code — enough that I built and published my own Flutter package (**`arch_wizard`**) for exactly that.
+
+**I build apps with Flutter and backends with Go and Node.js.** I also know my way around **Python (Django REST)** and **Laravel**, which helps me design SDKs and integrations for developers on those stacks.
+
+My work has grown from mobile apps into **whole systems**: realtime **live-streaming and voice-room apps**, the **backends** behind them (Go and Node.js, Redis, WebSockets), **admin panels and websites** (React / Next.js / TypeScript), and now the **media infrastructure itself**. As the founder of **Softing Global**, I'm building **OmniCast**, a live-streaming platform with its own **SFU engine in Go on Pion WebRTC**, SDKs for Flutter, web, React, Node.js, Python and Laravel, and a SaaS portal.
+
+- 📱 **40+ Flutter apps and prototypes** — live streaming, chat, multiplayer games, marketplaces, health, travel, utilities
+- 🔴 A **family of live-streaming social apps**: video/audio party rooms, co-hosting, gifts with animated effects, in-app games, admin panels
+- ⚙️ **Realtime backends**: Node.js + Socket.IO + Redis, Go + WebSocket + PostgreSQL, multi-tenant APIs
+- 🌐 **Websites and SaaS**: Next.js + TypeScript frontends, React admin dashboards, Docker Compose / Caddy deployments
 - 🧩 Author & maintainer of **arch_wizard** — a clean architecture + state management package for Flutter
-- 🏥 Built an **investor management app** for Medipark Specialized Hospital
-- 🚕 Built **Smooth Cars** — a ride-sharing app with realtime tracking
-- 🕋 Contributed to **Hatem** — a Hajj & Umrah services app
 - 🎓 Studying **CSE** at Times University Bangladesh
-- 🌱 Working with **Golang**, **Next.js / TypeScript** and **Django** on the backend and web side
+- 🌱 Currently deepening **Go**, **WebRTC / SFU design**, and **Next.js**; learning **data science** on the side
 
 <br/>
 
-## 📡 OmniCast — what I'm building now
+<h2 align="center"><img src="assets/h-omnicast.svg" alt="OmniCast — what I'm building now" width="100%"/></h2>
+
+<p align="center">A live-streaming platform I'm building end to end: <b>an engine, SDKs for every platform, and a SaaS portal</b>.<br/>An app connects with just three values: the engine URL, an API key and an API secret.</p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**⚙️ [Omnicast-Engine](https://github.com/Meharab-Islam/Omnicast-Engine)**
-The media server: Go + Pion WebRTC SFU with simulcast, co-hosting stage, PK battles, backend-credited gifts, multi-tenant projects, Redis, TURN and a one-command Docker deploy for a VPS.
-`#go` `#webrtc` `#sfu` `#docker`
-
-</td>
-<td width="50%" valign="top">
-
-**🖥️ [Omnicast-SAAS](https://github.com/Meharab-Islam/Omnicast-SAAS)**
-Website, customer portal and superadmin in one Next.js + React + TypeScript app, with a Go + SQLite backend for projects, API keys, webhooks, limits and usage.
-`#nextjs` `#typescript` `#go`
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/Meharab-Islam/Omnicast-Engine"><img src="assets/c-engine.svg" alt="Omnicast-Engine" width="100%"/></a></td>
+<td width="50%" valign="top"><a href="https://github.com/Meharab-Islam/Omnicast-SAAS"><img src="assets/c-saas.svg" alt="Omnicast-SAAS" width="100%"/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-**📱 [Flutter-Omnicast-Client](https://github.com/Meharab-Islam/Flutter-Omnicast-Client)**
-Flutter SDK for live rooms: connect with engine URL + API key + API secret, speaking indicators, seats, PK and gifts, with a ready-made UI kit.
-`#flutter` `#webrtc` `#sdk`
-
-</td>
-<td width="50%" valign="top">
-
-**🧰 Web, React, Node.js, Python & Laravel SDKs**
-Browser and React client SDKs plus backend SDKs for tokens, rooms, gifts, webhooks and metadata — all connecting the same way.
-`#sdk` `#react` `#nodejs` `#python` `#laravel`
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/Meharab-Islam/Flutter-Omnicast-Client"><img src="assets/c-flutter-sdk.svg" alt="Flutter-Omnicast-Client" width="100%"/></a></td>
+<td width="50%" valign="top"><img src="assets/c-sdks.svg" alt="Web, React, Node.js, Python and Laravel SDKs" width="100%"/></td>
 </tr>
 </table>
 
 <br/>
 
-## 🛠️ Tech Stack
+<h2 align="center"><img src="assets/h-live.svg" alt="Live streaming and social apps" width="100%"/></h2>
+
+Several production-style Flutter apps for **live video/audio rooms and social platforms**, sharing a toolbox I've refined over many builds:
+
+- **Realtime media:** WebRTC (`flutter_webrtc`), **LiveKit** and **Agora** integrations
+- **Social features:** party rooms, co-hosting, in-room chat, gifts with animated effects (VAP / alpha-video players), background music, in-app mini-games (**Flame**)
+- **Platform plumbing:** Firebase Auth / FCM push / Crashlytics, FFmpeg media processing, Pusher/Socket.IO channels, Redis-backed fan-out
+- **Back office:** Node.js and Go backends with **React admin panels** for users, rooms, gifts, agencies and reports
+
+<br/>
+
+<h2 align="center"><img src="assets/h-backends.svg" alt="Backends, SaaS and websites" width="100%"/></h2>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/c-agx.svg" alt="AGX Gaming" width="100%"/></td>
+<td width="50%" valign="top"><img src="assets/c-ecom.svg" alt="ecom_builder" width="100%"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/c-chat.svg" alt="Chat App" width="100%"/></td>
+<td width="50%" valign="top"><img src="assets/c-softin.svg" alt="Softin Global website" width="100%"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/c-savehare.svg" alt="Save-Hare" width="100%"/></td>
+<td width="50%" valign="top"><img src="assets/c-sites.svg" alt="Portfolio and business sites" width="100%"/></td>
+</tr>
+</table>
+
+<br/>
+
+<h2 align="center"><img src="assets/h-stack.svg" alt="Tech stack" width="100%"/></h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,go,nextjs,react,ts,nodejs,py,django,php,laravel,redis,docker,git,github,firebase,figma,androidstudio,vscode&theme=dark" />
+<img src="assets/stack.svg" alt="Daily drivers: Flutter, Dart, Go, Node.js. Comfortable: WebRTC, LiveKit, Agora, Socket.IO, Next.js, React, TypeScript, PostgreSQL, MySQL, Redis, Firebase, Docker. Familiar: Python/Django, Laravel/PHP, data science basics." width="100%"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,go,nodejs,express,ts,react,nextjs,tailwind,py,django,laravel,postgres,mysql,redis,sqlite,docker,firebase,prisma,git,github,androidstudio,xcode,vscode,postman,figma,ae&theme=dark" alt="Technology icons" />
 
 </div>
 
 <br/>
 
-<table align="center">
-<tr>
-<td valign="top" width="25%">
+<h2 align="center"><img src="assets/h-experience.svg" alt="Experience" width="100%"/></h2>
 
-### 📱 Mobile
-- Flutter & Dart
-- Clean Architecture
-- BLoC / Provider
-- Firebase
-
-</td>
-<td valign="top" width="25%">
-
-### 🔴 Realtime
-- SFU Architecture
-- WebRTC (Pion)
-- Live Streaming
-- Broadcasting
-- Simulcast
-
-</td>
-<td valign="top" width="25%">
-
-### ⚙️ Backend
-- Golang
-- Django (basic)
-- REST APIs & Webhooks
-- Redis, SQLite
-- Docker
-
-</td>
-<td valign="top" width="25%">
-
-### 🌐 Web & SDKs
-- Next.js, React
-- TypeScript
-- Node.js, Python, PHP/Laravel SDKs
-- Git & GitHub
-
-</td>
-</tr>
-</table>
+<div align="center">
+<img src="assets/experience.svg" alt="Timeline: Flutter Developer at Code Studio Software Company (Dec 2022 – Oct 2023), Websolution US (Jan 2024 – Jul 2024), Astha Insight, renamed Level 6 IT (Feb 2025 – Nov 2025); Founder and Lead Developer at Softing Global (Nov 2025 – Present)." width="100%"/>
+</div>
 
 <br/>
 
-## 💼 Experience
-
-<table>
-<tr><th align="left">Role</th><th align="left">Company</th><th align="left">Duration</th></tr>
-<tr><td>Founder & Lead Developer</td><td><b>Softing Global</b></td><td>Nov 2025 – Present</td></tr>
-<tr><td>Flutter Developer</td><td>Astha Insight <i>(renamed Level 6 IT)</i></td><td>Feb 2025 – Nov 2025</td></tr>
-<tr><td>Flutter Developer</td><td>Websolution US</td><td>Jan 2024 – Jul 2024</td></tr>
-<tr><td>Flutter Developer</td><td>Code Studio Software Company</td><td>Dec 2022 – Oct 2023</td></tr>
-</table>
-
-<br/>
-
-## 🚀 Other Projects
+<h2 align="center"><img src="assets/h-projects.svg" alt="More projects" width="100%"/></h2>
 
 <table>
 <tr>
-<td width="50%">
-
-**🧩 arch_wizard**
-Flutter package for clean architecture & state management.
-`#flutter-package` `#open-source`
-
-</td>
-<td width="50%">
-
-**🔧 sFinder**
-Mobile servicing platform connecting users with repair solutions.
-`#flutter` `#service-marketplace`
-
-</td>
+<td width="50%" valign="top"><img src="assets/c-arch.svg" alt="arch_wizard" width="100%"/></td>
+<td width="50%" valign="top"><img src="assets/c-sfinder.svg" alt="sFinder" width="100%"/></td>
 </tr>
 <tr>
-<td width="50%">
-
-**🚕 Smooth Cars**
-Ride-sharing app with realtime driver tracking.
-`#flutter` `#realtime-tracking`
-
-</td>
-<td width="50%">
-
-**🕋 Hatem**
-Hajj & Umrah services app.
-`#flutter` `#travel-services`
-
-</td>
+<td width="50%" valign="top"><img src="assets/c-smooth.svg" alt="Smooth Cars" width="100%"/></td>
+<td width="50%" valign="top"><img src="assets/c-hatem.svg" alt="Hatem" width="100%"/></td>
 </tr>
 <tr>
-<td colspan="2">
-
-**🏥 Medipark Investor App**
-Investor management app for Medipark Specialized Hospital.
-`#flutter` `#management-app`
-
-</td>
+<td width="50%" valign="top"><img src="assets/c-medipark.svg" alt="Medipark Investor App and UI" width="100%"/></td>
+<td width="50%" valign="top"><img src="assets/c-bus.svg" alt="School Bus Mobile App" width="100%"/></td>
 </tr>
 </table>
 
+<p align="center"><b>📲 Utility &amp; consumer apps</b> — Quran app with audio, mental-health tracker, expense manager, prepaid-meter status viewer, food delivery, salon &amp; spa, movie browsers, camera filters, and more: 40+ Flutter apps in total.</p>
+
 <br/>
 
-## 📊 GitHub Stats
+<h2 align="center"><img src="assets/h-stats.svg" alt="GitHub activity" width="100%"/></h2>
 
 <div align="center">
 
@@ -207,16 +143,16 @@ Investor management app for Medipark Specialized Hospital.
 
 <br/>
 
+<h2 align="center"><img src="assets/h-connect.svg" alt="Let's connect" width="100%"/></h2>
+
 <div align="center">
 
-## 📫 Let's Connect
-
-<a href="mailto:thisismeharab@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Meharab-Islam"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="tel:+8801837387206"><img src="https://img.shields.io/badge/-Call-25D366?style=for-the-badge&logo=phone&logoColor=white"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:2E5AAC&height=100&section=footer" width="100%"/>
+<a href="mailto:thisismeharab@gmail.com"><img src="assets/b-email.svg" alt="Email" width="290"/></a>
+<a href="https://github.com/Meharab-Islam"><img src="assets/b-github.svg" alt="GitHub" width="290"/></a>
+<a href="tel:+8801837387206"><img src="assets/b-call.svg" alt="Call or WhatsApp" width="290"/></a>
 
 </div>
+
+<br/>
+
+<img src="assets/footer.svg" alt="Always learning, always shipping." width="100%"/>
