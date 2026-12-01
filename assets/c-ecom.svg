@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="233" viewBox="0 0 620 233" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1226"/><stop offset="1" stop-color="#12214A"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="accentV" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2E5AAC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E5AAC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<style></style>
+
+<rect x="0.5" y="0.5" width="619" height="232" rx="18" fill="url(#bg)" stroke="rgba(148,163,184,0.18)"/>
+<g filter="url(#blur40)" opacity="0.5"><circle cx="580" cy="30" r="70" fill="url(#a)"><animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/></circle></g>
+<rect x="0" y="22" width="5" height="189" rx="2.5" fill="url(#a)"/>
+<text x="30" y="40" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.4" fill="#22D3EE">SAAS · GO + NEXT.JS</text>
+<text x="30" y="76" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#E8EEFC">ecom_builder</text>
+<text x="30" y="106" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#93A1C4">Multi-tenant website-builder SaaS: Go API + billing worker,</text>
+<text x="30" y="127" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#93A1C4">PostgreSQL, Redis, and a Next.js monorepo (tenant dashboard, super</text>
+<text x="30" y="148" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#93A1C4">admin, host-based storefronts).</text>
+<g transform="translate(30,191)"><rect width="36" height="26" rx="13" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="18.0" y="17.5" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E8EEFC" text-anchor="middle">go</text></g>
+<g transform="translate(74,191)"><rect width="66" height="26" rx="13" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="33.0" y="17.5" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E8EEFC" text-anchor="middle">nextjs</text></g>
+<g transform="translate(148,191)"><rect width="51" height="26" rx="13" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/><text x="25.5" y="17.5" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#E8EEFC" text-anchor="middle">saas</text></g>
+
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="76" viewBox="0 0 1100 76" role="img">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A1226"/><stop offset="1" stop-color="#12214A"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="accentV" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2E5AAC"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<style></style>
+
+<rect x="0" y="0" width="1100" height="76" rx="14" fill="url(#bg)" stroke="rgba(148,163,184,0.18)"/>
+<rect x="0" y="0" width="8" height="76" rx="4" fill="url(#accentV)"/>
+<text x="34" y="46" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#22D3EE" opacity="0.9">02</text>
+<text x="76" y="46" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="700" fill="#E8EEFC">OmniCast</text>
+<text x="1072" y="45" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#93A1C4" text-anchor="end">what I'm building now</text>
+<rect x="76" y="58" width="60" height="3" rx="1.5" fill="url(#accent)"><animate attributeName="width" values="60;180;60" dur="5s" repeatCount="indefinite"/></rect>
+
+</svg>
