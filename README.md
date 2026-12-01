@@ -2,15 +2,13 @@
 
 <img src="assets/hero.svg" alt="Meharab Islam Nibir — Flutter developer, Go and Node.js backends, realtime and live-streaming systems" width="100%"/>
 
-<a href="https://github.com/Meharab-Islam">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=760&lines=6%2B+Years+in+the+Software+Industry;Flutter+%26+Mobile+App+Developer;40%2B+Flutter+apps+%E2%80%94+live+streaming%2C+chat%2C+games%2C+marketplaces;Backends+in+Go+and+Node.js;Building+OmniCast%3A+Go+%2B+Pion+WebRTC+SFU+engine;Always+learning%2C+always+shipping." alt="Typing SVG" />
-</a>
+<img src="assets/typing.svg" alt="6+ years in the software industry · Flutter and mobile apps · Backends in Go and Node.js · Building OmniCast" width="100%"/>
 
 <br/><br/>
 
-<a href="mailto:thisismeharab@gmail.com"><img src="https://img.shields.io/badge/Gmail-thisismeharab%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="tel:+8801837387206"><img src="https://img.shields.io/badge/Phone-%2B880%201837--387206-25D366?style=flat-square&logo=whatsapp&logoColor=white"/></a>
-<a href="https://github.com/Meharab-Islam"><img src="https://img.shields.io/badge/GitHub-Meharab--Islam-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="mailto:thisismeharab@gmail.com"><img src="assets/p-email.svg" alt="Email: thisismeharab@gmail.com" height="44"/></a>
+<a href="tel:+8801837387206"><img src="assets/p-phone.svg" alt="Phone: +880 1837-387206" height="44"/></a>
+<a href="https://github.com/Meharab-Islam"><img src="assets/p-github.svg" alt="GitHub: Meharab-Islam" height="44"/></a>
 
 </div>
 
@@ -91,10 +89,6 @@ Several production-style Flutter apps for **live video/audio rooms and social pl
 
 <img src="assets/stack.svg" alt="Daily drivers: Flutter, Dart, Go, Node.js. Comfortable: WebRTC, LiveKit, Agora, Socket.IO, Next.js, React, TypeScript, PostgreSQL, MySQL, Redis, Firebase, Docker. Familiar: Python/Django, Laravel/PHP, data science basics." width="100%"/>
 
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,go,nodejs,express,ts,react,nextjs,tailwind,py,django,laravel,postgres,mysql,redis,sqlite,docker,firebase,prisma,git,github,androidstudio,xcode,vscode,postman,figma,ae&theme=dark" alt="Technology icons" />
-
 </div>
 
 <br/>
@@ -132,12 +126,7 @@ Several production-style Flutter apps for **live video/audio rooms and social pl
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Meharab-Islam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meharab-Islam&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Meharab-Islam&theme=tokyonight&hide_border=true" />
+<img src="assets/stats.svg" alt="GitHub numbers: public repositories, active repositories, stars and followers" width="100%"/>
 
 </div>
 
